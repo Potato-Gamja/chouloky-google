@@ -1,0 +1,21 @@
+*{box-sizing:border-box}body{margin:0;background:#101713;color:#f1e9d3;font:14px Arial,sans-serif}main{width:min(720px,100%);margin:32px auto;padding:24px;background:#19221c;border:1px solid #8b805a;border-radius:16px}header h1{font-size:23px;margin:0 0 8px}header p,p,small{color:#bec8bb;line-height:1.55}small{display:block;font-size:12px}.tabs{display:flex;gap:6px;overflow:auto;margin:24px 0;border-bottom:1px solid #61705d;padding-bottom:12px}.tabs button[aria-pressed=true]{background:#536047;border-color:#d4c188}section[hidden]{display:none}section label{display:grid;gap:7px;margin:17px 0;font-weight:600}.check{display:flex;align-items:center;gap:8px}input,select,button{font:inherit}input[type=text],input[type=url],input[type=file],select{width:100%;padding:10px;color:#fff;background:#26332a;border:1px solid #6b755d;border-radius:7px}input[type=color]{height:36px;width:65px}.range{display:flex;gap:8px;align-items:center}.range input[type=range]{flex:1;accent-color:#bfaf78}.range input[type=number]{width:78px;padding:6px;color:#fff;background:#26332a;border:1px solid #6b755d;border-radius:6px}button{padding:9px 12px;background:#364437;color:#f2e6c9;border:1px solid #a59667;border-radius:7px;cursor:pointer}button:hover{background:#4a5945}button:disabled{opacity:.4;cursor:default}.actions{display:flex;gap:8px;flex-wrap:wrap}h3{border-bottom:1px solid #66735e;padding-bottom:8px;margin-top:26px}#studioStatus:not(:empty){padding:12px;border-radius:8px;background:#344334;color:#f7e6af;position:sticky;bottom:10px}.foot{margin-top:24px;font-size:12px}
+.undo-area{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:18px;padding:12px;border:1px solid #52604b;border-radius:10px;background:#202b23}.undo-area small{flex:1;min-width:180px}
+
+/* 작은 별도 창에서도 설정 종류와 현재 위치를 쉽게 확인할 수 있습니다. */
+body { line-height:1.45; }
+main { width:min(720px,calc(100% - 24px)); margin:12px auto; padding:20px; }
+header p { margin:0; }
+.tabs { position:sticky; top:0; z-index:5; margin:18px -20px 20px; padding:10px 20px; background:#19221c; border-top:1px solid #39483b; border-bottom:1px solid #61705d; scrollbar-width:thin; scrollbar-color:#849081 transparent; }
+.tabs button { flex:none; white-space:nowrap; border-color:transparent; background:transparent; }
+.tabs button[aria-pressed=true] { border-color:#d4c188; background:#536047; }
+section label.check { display:flex; align-items:center; gap:9px; margin:16px 0; }
+section label.check input { width:16px; height:16px; accent-color:#c3b47d; flex:none; }
+section label small { font-weight:400; }
+section label { margin:15px 0; }
+.range input[type=range] { min-width:0; }
+input[type=number] { font-variant-numeric:tabular-nums; text-align:right; }
+input:focus-visible,select:focus-visible,button:focus-visible { outline:2px solid #ead69c; outline-offset:2px; }
+button { min-height:36px; }
+.actions { margin:10px 0; }
+#studioStatus:not(:empty) { z-index:6; box-shadow:0 4px 14px #0006; }
+@media (max-width:420px) { main { width:100%; margin:0; padding:16px; border:0; border-radius:0; } .tabs { margin-left:-16px; margin-right:-16px; padding-left:16px; padding-right:16px; } .range input[type=number] { width:64px; } }

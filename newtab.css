@@ -1,0 +1,6 @@
+html, body { min-height:100%; margin:0; background:#101713; color:#e8e1ce; }
+body { font:14px/1.5 system-ui,sans-serif; }
+.fallback { max-width:36rem; margin:0 auto; padding:24px; opacity:0; visibility:hidden; animation:show-fallback 0s 1.2s forwards; }
+.fallback a { color:#d9c787; }
+.fallback a:focus-visible { outline:2px solid #d9c787; outline-offset:3px; }
+@keyframes show-fallback { to { opacity:1; visibility:visible; } }

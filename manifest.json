@@ -1,0 +1,60 @@
+{
+  "manifest_version": 3,
+  "name": "Chouloky Google 꾸미기",
+  "version": "0.6.1",
+  "description": "새 탭에서 Google 홈페이지를 열고 배경을 꾸밉니다.",
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.google.com/*",
+        "https://google.com/*",
+        "https://www.google.co.kr/*",
+        "https://google.co.kr/*"
+      ],
+      "js": [
+        "content.js",
+        "shortcuts-dialog.js",
+        "studio-model.js",
+        "studio-content.js",
+        "update-banner.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "background/default.png"
+      ],
+      "matches": [
+        "https://www.google.com/*",
+        "https://google.com/*",
+        "https://www.google.co.kr/*",
+        "https://google.co.kr/*"
+      ]
+    }
+  ],
+  "action": {
+    "default_title": "Google 배경 설정",
+    "default_popup": "popup.html"
+  },
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_ui": {
+    "page": "popup.html",
+    "open_in_tab": true
+  },
+  "host_permissions": [
+    "https://api.github.com/"
+  ]
+}

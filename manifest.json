@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Chouloky Google 꾸미기",
-  "version": "1.0.1",
+  "version": "1.0.0",
   "description": "새 탭에서 Google 홈페이지를 열고 배경을 꾸밉니다.",
   "permissions": [
     "storage"

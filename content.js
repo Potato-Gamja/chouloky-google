@@ -1,5 +1,10 @@
 // Google 홈페이지의 실제 검색 및 계정 메뉴를 유지한다.
 const validHomepage=location.pathname==='/'||location.pathname==='/webhp';
+// 저장된 배경 설정을 기다리지 않고 일반 홈페이지의 사이드바를 숨긴다.
+if(validHomepage){
+ const markHomepage=()=>{if(!document.documentElement)return false;document.documentElement.classList.add('chouloky-google-studio');return true};
+ if(!markHomepage()){const earlyObserver=new MutationObserver(()=>{if(markHomepage())earlyObserver.disconnect()});earlyObserver.observe(document,{childList:true})}
+}
 // Google이 홈페이지 주소에 직접 표시한 숫자 순번만 저장합니다.
 if(validHomepage){const params=new URLSearchParams(location.search),values=params.getAll('authuser');if(values.length===1&&/^(?:0|[1-9]\d?)$/.test(values[0])){try{chrome.storage.local.set({googleHomeAccountIndexV1:values[0]}).catch(()=>{})}catch{}}}
 const configKey='googleHomeBackgroundV1';

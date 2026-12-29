@@ -4,7 +4,9 @@ Google 홈페이지를 데스해머쵸로키 테마로 꾸미는 Chrome 확장 �
 
 ## 설치 방법
 
-1. [최신 릴리스](https://github.com/Potato-Gamja/chouloky-google/releases/latest)에서 배포 파일 또는 `Source code (zip)`을 내려받아 압축을 풉니다. 릴리스가 아직 없다면 저장소의 **Code → Download ZIP**을 사용할 수 있습니다.
+**최신 버전: 1.0.1** · [릴리스 안내](https://github.com/Potato-Gamja/chouloky-google/releases/tag/v1.0.1)
+
+1. [ChoulokyGoogle-1.0.1.zip 다운로드](https://github.com/Potato-Gamja/chouloky-google/releases/download/v1.0.1/ChoulokyGoogle-1.0.1.zip) 후 압축을 풉니다.
 2. Chrome 주소창에 `chrome://extensions`를 입력하고 **개발자 모드**를 켭니다.
 3. **압축해제된 확장 프로그램을 로드합니다**를 누르고, `manifest.json`이 들어 있는 폴더를 선택합니다.
 4. 새 탭을 열면 꾸며진 Google 홈페이지가 나타납니다.
